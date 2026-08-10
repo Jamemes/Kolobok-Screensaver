@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<mod>
+	<assets base_path="assets/">
+		<group name="guis/">
+				<file :name="kolobok1.texture"/>
+				<file :name="kolobok2.texture"/>
+				<file :name="kolobok3.texture"/>
+				<file :name="kolobok4.texture"/>
+				<file :name="kolobok5.texture"/>
+				<file :name="kolobok6.texture"/>
+				<file :name="kolobok7.texture"/>
+		</group>
+	</assets>
+</mod>

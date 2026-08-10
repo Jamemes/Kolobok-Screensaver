@@ -10,7 +10,7 @@
 		{
 			"identifier" : "main",
 			"host": {
-				"meta": "https://raw.githubusercontent.com/Jamemes/kolobok-screensaver/meta/meta.json"
+				"meta": "https://raw.githubusercontent.com/Jamemes/Kolobok-Screensaver/meta/meta.json"
 			}
 		}
 	]
