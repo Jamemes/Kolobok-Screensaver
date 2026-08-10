@@ -1,0 +1,17 @@
+{
+	"name": "Kolobok Screensaver",
+	"description": "Kolobok Screensaver.",
+	"author": "Jamemes",
+	"version": "1",
+	"hooks": [
+		{"hook_id": "lib/managers/menu/menucomponentmanager", "script_path": "menucomponentmanager.lua"}
+	],
+	"updates" : [
+		{
+			"identifier" : "main",
+			"host": {
+				"meta": "https://raw.githubusercontent.com/Jamemes/kolobok-screensaver/meta/meta.json"
+			}
+		}
+	]
+}
